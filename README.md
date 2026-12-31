@@ -1,32 +1,33 @@
 # Summer 2027 Legal Internships in California
 
-Summer 2027 internships and summer associate programs for law students in Los Angeles, San Francisco, Silicon Valley, San Diego and the rest of California: law firms, public defenders, government offices, nonprofits and companies. Read each posting for the class year it takes.
+Summer 2027 internships and summer associate programs for law students in Los Angeles, San Francisco, Silicon Valley, San Diego and the rest of California: law firms, public defenders, government offices, nonprofits and companies.
 
-**46 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-search).
+**46 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-account).** Free account with Google, no card. You need it to apply.
 
-Jump to: [More closing dates](#more-closing-dates)
+**Closing in the next 31 days (5 jobs)**
 
-**Closing in the next 14 days (2 jobs)**
-
-- **Dec 31** · [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · San Francisco Public Defender · San Francisco, CA
-- **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · Hanson Bridgett · San Francisco, CA
+- **Dec 31** · [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · San Francisco Public Defender · San Francisco, CA · unpaid
+- **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · Hanson Bridgett · San Francisco, CA · $185K yearly rate
+- **Jan 18** · [2027 1L Legal Scholar Program](https://www.bellavego.com/jobs/san-diego-county-district-attorney-2027-1l-legal-scholar-program-4d958de?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · San Diego County District Attorney · San Diego, CA
+- **Jan 19** · [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · San Diego County Public Defender · San Diego, CA
+- **Jan 31** · [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · Federal Public Defender, Central District of California · Los Angeles, CA · unpaid
 - [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
-- [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · California Attorney General · San Francisco, CA · posted Dec 26
-- [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Diego City Attorney · San Diego, CA · posted Dec 26
-- [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Diego County Public Defender · San Diego, CA · posted Dec 26
-- [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Federal Public Defender, Central District of California · Los Angeles, CA · posted Dec 25
-- [Summer 2027 Legal Intern](https://www.bellavego.com/jobs/divergent-technologies-summer-2027-legal-intern-d5a65d5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Divergent Technologies · Torrance, CA · posted Dec 22
-
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-new). Sign in with Google, no card.
+- [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · California Attorney General · San Francisco, CA · unpaid · posted Dec 26
+- [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Diego City Attorney · San Diego, CA · unpaid · posted Dec 26
+- [Summer 2027 Legal Intern](https://www.bellavego.com/jobs/divergent-technologies-summer-2027-legal-intern-d5a65d5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Divergent Technologies · Torrance, CA · $72K-$99K yearly rate · posted Dec 22
+- [Legal Intern](https://www.bellavego.com/jobs/csaa-insurance-group-legal-intern-04103b5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · CSAA Insurance Group · Remote · $60K yearly rate · posted Dec 22
+- [Summer Law Clerk (1L)](https://www.bellavego.com/jobs/fragomen-summer-law-clerk-1l-69c6c91?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Fragomen · Silicon Valley, CA · posted Dec 15
 
 **Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
+
+Read each posting for the class year it takes.
 
 **46 open postings from 26 employers on our board**.
 
@@ -34,15 +35,12 @@ Jump to: [More closing dates](#more-closing-dates)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 18 | San Diego County District Attorney | [2027 1L Legal Scholar Program](https://www.bellavego.com/jobs/san-diego-county-district-attorney-2027-1l-legal-scholar-program-4d958de?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing) |
-| Jan 19 | San Diego County Public Defender | [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing) |
-| Jan 31 | Federal Public Defender, Central District of California | [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing) |
 | Feb 15 | San Diego City Attorney | [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing) |
 | Feb 19 | California Attorney General | [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing) |
 | Feb 28 | Morrison Foerster | [2027 1L + 2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-los-angeles-196a8b3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing)<br>[2027 1L + 2028 2L Summer Associate - Palo Alto](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-palo-alto-950c42c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing)<br>[2027 1L + 2028 2L Summer Associate - San Diego](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-san-diego-5880dbd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing)<br>[+7 more](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.closing-more) |
@@ -133,4 +131,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new).

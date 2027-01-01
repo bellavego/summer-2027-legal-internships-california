@@ -26,15 +26,9 @@ Summer 2027 internships and summer associate programs for law students in Los An
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
-Read each posting for the class year it takes.
-
-**46 open postings from 26 employers on our board**.
-
-**Employers with the most open roles:** Morrison Foerster (10), Public Counsel (7), Alston and Bird (3), Perkins Coie (3), Skadden (2). 12 postings state pay and 18 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Read each posting for the class year it takes.
 
 ## More closing dates
 
@@ -98,6 +92,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.firm) | [2027 Summer Intern - Immigrants' Rights Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-immigrants-rights-project-9274a02?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.role) | Los Angeles, CA | Summer 2027 |  | Sep 1 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-immigrants-rights-project-9274a02?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.apply) |
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.firm) | [2027 Summer Intern - Consumer Rights & Economic Justice Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.role) | Los Angeles, CA | Summer 2027 |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.apply) |
 | [Konare Law](https://www.bellavego.com/firms/konare-law/1l-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/konare-law-2027-summer-associate-6572925?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.role) | San Diego, CA | 1L |  | Aug 7 | [Apply](https://www.bellavego.com/jobs/konare-law-2027-summer-associate-6572925?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.apply) |
+
+## This list in numbers
+
+**46 open postings from 26 employers on our board**.
+
+**Employers with the most open roles:** Morrison Foerster (10), Public Counsel (7), Alston and Bird (3), Perkins Coie (3), Skadden (2). 12 postings state pay and 18 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 

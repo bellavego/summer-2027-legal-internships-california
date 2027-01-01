@@ -2,9 +2,17 @@
 
 Summer 2027 internships and summer associate programs for law students in Los Angeles, San Francisco, Silicon Valley, San Diego and the rest of California: law firms, public defenders, government offices, nonprofits and companies.
 
-**46 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-search).
+**46 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-account).** Free account with Google, no card. You need it to apply.
+
+**Posted since Dec 22: 7 jobs**
+
+- [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · California Attorney General · San Francisco, CA · unpaid · posted Dec 26
+- [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Diego City Attorney · San Diego, CA · unpaid · posted Dec 26
+- [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Francisco Public Defender · San Francisco, CA · unpaid · posted Dec 26
+- [Summer 2027 Legal Intern](https://www.bellavego.com/jobs/divergent-technologies-summer-2027-legal-intern-d5a65d5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Divergent Technologies · Torrance, CA · $72K-$99K yearly rate · posted Dec 22
+- [Legal Intern](https://www.bellavego.com/jobs/csaa-insurance-group-legal-intern-04103b5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · CSAA Insurance Group · Remote · $60K yearly rate · posted Dec 22
 
 **Closing in the next 31 days (4 jobs)**
 
@@ -13,14 +21,6 @@ Summer 2027 internships and summer associate programs for law students in Los An
 - **Jan 19** · [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · San Diego County Public Defender · San Diego, CA
 - **Jan 31** · [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-closing) · Federal Public Defender, Central District of California · Los Angeles, CA · unpaid
 - [More closing dates](#more-closing-dates)
-
-**Newest free jobs**
-
-- [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · California Attorney General · San Francisco, CA · unpaid · posted Dec 26
-- [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Diego City Attorney · San Diego, CA · unpaid · posted Dec 26
-- [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · San Francisco Public Defender · San Francisco, CA · unpaid · posted Dec 26
-- [Summer 2027 Legal Intern](https://www.bellavego.com/jobs/divergent-technologies-summer-2027-legal-intern-d5a65d5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · Divergent Technologies · Torrance, CA · $72K-$99K yearly rate · posted Dec 22
-- [Legal Intern](https://www.bellavego.com/jobs/csaa-insurance-group-legal-intern-04103b5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-california&utm_content=summer-2027-legal-internships-california.top-free) · CSAA Insurance Group · Remote · $60K yearly rate · posted Dec 22
 
 **Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
